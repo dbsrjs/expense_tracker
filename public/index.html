@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>가계부</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div id="app-container">
+    <nav id="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">가계부</h1>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#/" class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">📊</span><span class="nav-label">대시보드</span>
+        </a></li>
+        <li><a href="#/transactions" class="nav-item" data-view="transactions">
+          <span class="nav-icon">📋</span><span class="nav-label">내역</span>
+        </a></li>
+        <li><a href="#/statistics" class="nav-item" data-view="statistics">
+          <span class="nav-icon">📈</span><span class="nav-label">통계</span>
+        </a></li>
+        <li><a href="#/budget" class="nav-item" data-view="budget">
+          <span class="nav-icon">💳</span><span class="nav-label">예산</span>
+        </a></li>
+        <li><a href="#/recurring" class="nav-item" data-view="recurring">
+          <span class="nav-icon">🔄</span><span class="nav-label">고정지출</span>
+        </a></li>
+      </ul>
+    </nav>
+
+    <main id="main-content">
+      <div id="view-container"></div>
+    </main>
+
+    <nav id="bottom-nav">
+      <a href="#/" class="bottom-nav-item active" data-view="dashboard">
+        <span class="nav-icon">📊</span><span class="nav-label">대시보드</span>
+      </a>
+      <a href="#/transactions" class="bottom-nav-item" data-view="transactions">
+        <span class="nav-icon">📋</span><span class="nav-label">내역</span>
+      </a>
+      <a href="#/statistics" class="bottom-nav-item" data-view="statistics">
+        <span class="nav-icon">📈</span><span class="nav-label">통계</span>
+      </a>
+      <a href="#/budget" class="bottom-nav-item" data-view="budget">
+        <span class="nav-icon">💳</span><span class="nav-label">예산</span>
+      </a>
+      <a href="#/recurring" class="bottom-nav-item" data-view="recurring">
+        <span class="nav-icon">🔄</span><span class="nav-label">고정지출</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- 모달 컨테이너 -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div id="modal-content" class="modal-content"></div>
+  </div>
+
+  <!-- 토스트 컨테이너 -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/js/utils/format.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/components/toast.js"></script>
+  <script src="/js/components/modal.js"></script>
+  <script src="/js/views/dashboard.js"></script>
+  <script src="/js/views/transactions.js"></script>
+  <script src="/js/views/statistics.js"></script>
+  <script src="/js/views/budget.js"></script>
+  <script src="/js/views/recurring.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
